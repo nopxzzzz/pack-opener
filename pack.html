@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Mở Pack Cầu Thủ</title>
+
+<style>
+body {
+    background: #0b1020;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 20px;
+    background: gold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.card {
+    margin-top: 30px;
+    font-size: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>⚽ Pack Opener</h1>
+
+<button onclick="openPack()">MỞ PACK</button>
+
+<div class="card" id="result">???</div>
+
+<script>
+
+const players = [
+"Messi ⭐⭐⭐⭐⭐",
+"Ronaldo ⭐⭐⭐⭐⭐",
+"Haaland ⭐⭐⭐⭐",
+"Mbappe ⭐⭐⭐⭐⭐",
+"Bellingham ⭐⭐⭐⭐",
+"Salah ⭐⭐⭐⭐",
+"Random Bronze ⭐"
+];
+
+function openPack(){
+    let random = Math.floor(Math.random()*players.length);
+    document.getElementById("result").innerText = players[random];
+}
+
+</script>
+
+</body>
+</html>
